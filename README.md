@@ -14,7 +14,11 @@ A Python package for local map quality assessment using correlation analysis bet
 pip install -e .
 ```
 
-## Usage
+## Commandline usage
+
+compare_half_maps -h # should get you started
+
+## API
 
 ```python
 from src.compare import Compare
