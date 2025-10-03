@@ -23,7 +23,11 @@ classifiers = [
 dependencies = [
     "numpy",
     "gemmi",
+    "scipy",
 ]
+
+[project.scripts]
+compare-maps = "src.compare_two_maps:main"
 
 [project.optional-dependencies]
 dev = [
