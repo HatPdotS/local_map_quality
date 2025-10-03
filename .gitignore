@@ -1,0 +1,7 @@
+local_map_quality.egg-info/
+.vscode/
+src/__pycache__/
+test_data/corr_map_FT.ccp4
+test_data/corr_map.ccp4
+test_data/Mask_BM.ccp4
+test_data/test_comp_map.out

@@ -1,0 +1,3 @@
+Direct method time: 27.578349113464355
+FFT method time: 2.1772165298461914
+Test passed: Correlation maps from direct and FT methods match within tolerance.
